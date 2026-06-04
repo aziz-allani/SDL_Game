@@ -1,0 +1,12 @@
+prog:main.o time.o map.o pres.o collisionparfaite.o
+	gcc main.o time.o map.o pres.o collisionparfaite.o -o prog -lSDL -lSDL_image -lSDL_mixer -lSDL_ttf
+main.o:main.c
+	gcc -c main.c -g
+time.o:time.c 
+	gcc -c time.c -g
+map.o:map.c
+	gcc -c map.c -g 
+pres.o:pres.c
+	gcc -c pres.c -g
+collisionparfaite.o:collisionparfaite.c
+	gcc -c collisionparfaite.c -g
